@@ -1,0 +1,41 @@
+company,country,sector,employees,founded_year,revenue_est_eur_m,growth_pct,website
+Northstar Analytics,Denmark,B2B SaaS,305,2008,65.0,38.2,https://northstar.example.com
+Veritas Cloud,Netherlands,B2B SaaS,62,2005,12.3,32.2,https://veritas.example.com
+Lumen Analytics,Sweden,Fintech SaaS,409,2005,59.0,42.5,https://lumen.example.com
+Cobalt Labs,France,Fintech SaaS,378,2015,43.1,8.3,https://cobalt.example.com
+Helio Technologies,Ireland,B2B SaaS,1228,2019,152.9,30.9,https://helio.example.com
+Aether Technologies,Germany,B2B SaaS,1339,2016,159.0,33.0,https://aether.example.com
+Orbital Analytics,Italy,B2B SaaS,1735,2012,194.4,48.1,https://orbital.example.com
+Cardinal Technologies,Spain,Vertical SaaS,552,2011,94.4,37.8,https://cardinal.example.com
+Meridian Analytics,Spain,Consumer App,748,2012,154.2,11.5,https://meridian.example.com
+Quanta Technologies,Switzerland,Vertical SaaS,885,2015,173.6,46.8,https://quanta.example.com
+Solis IO,Finland,B2B SaaS,1214,2007,202.2,14.0,https://solis.example.com
+Verge Cloud,France,Data & Analytics,989,2019,165.6,10.4,https://verge.example.com
+Nimbus Labs,Sweden,Vertical SaaS,480,2017,69.4,21.8,https://nimbus.example.com
+Forge Labs,UK,Cybersecurity,75,2010,16.5,44.2,https://forge.example.com
+Arbor Technologies,France,Cybersecurity,957,2013,151.0,53.5,https://arbor.example.com
+Pelican IO,Italy,Consumer App,278,2013,33.1,43.0,https://pelican.example.com
+Vantage Software,Netherlands,B2B SaaS,1018,2013,116.2,53.5,https://vantage.example.com
+Beacon IO,Poland,B2B SaaS,1198,2011,218.3,10.9,https://beacon.example.com
+Tessera IO,Switzerland,B2B SaaS,1984,2015,231.0,28.4,https://tessera.example.com
+Halcyon Systems,Poland,Consumer App,1156,2006,208.8,15.5,https://halcyon.example.com
+Atlas Cloud,UK,Consumer App,539,2009,124.1,9.7,https://atlas.example.com
+Cinder Technologies,Germany,Consumer App,944,2011,134.3,51.3,https://cinder.example.com
+Drift IO,Germany,Fintech SaaS,730,2016,81.4,25.8,https://drift.example.com
+Ember Cloud,Germany,IT Services,84,2012,20.7,33.6,https://ember.example.com
+Fathom Systems,Spain,B2B SaaS,521,2015,61.1,6.7,https://fathom.example.com
+Granite Labs,Netherlands,Vertical SaaS,1044,2020,137.1,15.6,https://granite.example.com
+Ibex Technologies,Germany,DevTools,176,2018,28.7,24.4,https://ibex.example.com
+Juniper IO,Italy,Fintech SaaS,1105,2017,246.1,40.9,https://juniper.example.com
+Kestrel IO,Germany,Data & Analytics,322,2018,51.6,12.5,https://kestrel.example.com
+Lattice Technologies,Poland,Vertical SaaS,943,2008,113.6,5.6,https://lattice.example.com
+Marlin Cloud,Switzerland,Data & Analytics,1912,2010,232.0,24.1,https://marlin.example.com
+Nexa Technologies,Netherlands,Vertical SaaS,114,2017,19.4,16.8,https://nexa.example.com
+Onyx IO,Germany,DevTools,1344,2020,175.7,11.0,https://onyx.example.com
+Pinnacle Software,UK,Vertical SaaS,797,2015,185.3,6.0,https://pinnacle.example.com
+Quill Cloud,Poland,IT Services,578,2007,135.1,47.3,https://quill.example.com
+Ridge Systems,Italy,Cybersecurity,287,2012,62.6,33.1,https://ridge.example.com
+Sable Systems,Netherlands,Fintech SaaS,978,2013,148.0,13.6,https://sable.example.com
+Talon Analytics,Germany,Vertical SaaS,268,2019,37.1,19.4,https://talon.example.com
+Umbra IO,UK,Consumer App,1071,2008,157.2,6.8,https://umbra.example.com
+Volta Labs,UK,Cybersecurity,393,2012,90.5,22.2,https://volta.example.com
